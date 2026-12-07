@@ -1,0 +1,189 @@
+<style>
+
+.clp-banner {
+    position: relative;
+    width: 100%;
+    height: 215px;
+    background-image: url('https://dam.generac.com/ImConvServlet/imconv/2c6a18163bd3539dfebef9e2eb904decd5e84b58/original');
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+}
+
+.clp-banner::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 80%;
+    height: 100%;
+    background: linear-gradient(to right, rgba(0,0,0,.6), rgba(0,0,0,0));
+    z-index: 1;
+}
+
+.clp-banner-text {
+    position: absolute;
+    top: 50%;
+    left: 5%;
+    transform: translateY(-50%);
+    text-align: left;
+    color: white;
+    z-index: 2;
+}
+
+.clp-banner-text h1 {
+    font-size: 4.5rem;
+    font-weight: bold;
+    margin: 0;
+    line-height: .9;
+    text-shadow: 2px 2px 4px rgba(0,0,0,.6);
+    text-transform: uppercase;
+}
+
+.clp-banner-text h2 {
+    font-size: 1.6rem;
+    margin: 0 !important;
+    text-shadow: 1px 1px 3px rgba(0,0,0,.6);
+    color: #fff;
+    font-weight: 900;
+    padding: 0 !important;
+    line-height: 1.3em !important;
+    text-transform: uppercase;
+}
+
+/* Buyer's Guide Card */
+
+.buyers-guide-card-link,
+.buyers-guide-card-link:visited,
+.buyers-guide-card-link:hover,
+.buyers-guide-card-link:active,
+.buyers-guide-card-link:focus {
+    text-decoration: none;
+    outline: none;
+}
+
+.buyers-guide-card {
+    margin: 5px 0 20px;
+    background: #fff;
+    border: 1px solid #dcdcdc;
+    padding: 15px;
+    box-shadow: 0 3px 8px rgba(0,0,0,.08);
+}
+
+.buyers-guide-card {
+    transition: all .2s ease;
+}
+
+.buyers-guide-card:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,.12);
+    border-color: #d0d0d0;
+}
+.buyers-guide-card-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: inherit;
+}
+
+.buyers-guide-card-image {
+    width: 120px;
+    flex-shrink: 0;
+}
+
+.buyers-guide-card-image img {
+    width: 100%;
+    display: block;
+    border: 1px solid #d9d9d9;
+}
+
+.buyers-guide-card-content {
+    flex: 1;
+}
+
+.buyers-guide-card-title {
+    font-family: Arial, sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 2px;
+    line-height: 1.2;
+}
+
+.buyers-guide-card-description {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 4px;
+    line-height: 1.4;
+}
+
+.buyers-guide-card-cta {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #007a87;
+}
+
+@media (max-width: 767px) {
+
+    .clp-banner {
+        display: none;
+    }
+
+    .buyers-guide-card {
+        margin: 0px 0 10px;
+        padding: 15px;
+    }
+
+    .buyers-guide-card-image {
+        width: 70px;
+    }
+
+    .buyers-guide-card-title {
+        font-size: 18px;
+    }
+
+    .buyers-guide-card-description,
+    .buyers-guide-card-cta {
+        font-size: 14px;
+    }
+}
+
+</style>
+
+<div class="clp-banner">
+    <div class="clp-banner-text">
+        <h1>Clear A Path</h1>
+        <h2>With a DR Snow Blower</h2>
+    </div>
+</div>
+
+<div class="buyers-guide-card">
+
+    <a href="/dsb-article" class="buyers-guide-card-link">
+
+        <div class="buyers-guide-card-image">
+            <img src="https://dam.generac.com/ImConvServlet/imconv/a7b07a5d568566a0b20b49f0fbd045ecc2c8267a/original"
+                 alt="Snow Blower Buyer's Guide">
+        </div>
+
+        <div class="buyers-guide-card-content">
+
+            <div class="buyers-guide-card-title">
+                Snow Blower Buyer's Guide
+            </div>
+
+            <div class="buyers-guide-card-description">
+                Find the right snow blower for your needs.
+            </div>
+
+            <div class="buyers-guide-card-cta">
+                Read the guide →
+            </div>
+
+        </div>
+
+    </a>
+
+</div>
